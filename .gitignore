@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+server.log
+models/*.onnx
+test_data/
+scripts/__pycache__/
+tests/__pycache__/
+.pytest_cache/
